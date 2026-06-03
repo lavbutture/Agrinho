@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt/br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro, Forte e Sustentavel</title>
+    <link rel="stylecheet" href="style.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+body {
+    background: #f1f7f2;
+    color: #2d3748;
+    line-height: 1.6;
+}
+header {
+    background: linear-gradient(135deg, #124d52, #015e4e);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    position: relative;
+    overflow: hidden;
+}
+header h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    background: rgb(197, 255, 245);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    flex-wrap: wrap;
+}
+nav button {
+    background: #f0fdf4;
+    border: 2px solid #026444;
+    color: #000000;
+    padding: 10px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+nav button:hover, nav button.active-btn {
+    background: #066e69;
+    color: white;
+    border-color: #02534f;
+    transform: translateY(-2px);
+}
+.main-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+.tab {
+    display: none;
+    animation: fadeIn 0.5s ease-in-out forwards;
+}
+.tab.active {
+    display: block;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.card {
+    background: white;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+    border: 1px solid #e2e8f0;
+}
+.card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+.card-content {
+    padding: 40px;
+}
+.card h2 {
+    color: #006577;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.card p {
+    font-size: 1.1rem;
+    color: #006d77;
+    margin-bottom: 20px;
+}
+.highlight-box {
+    background: #f0fdf4;
+    border-left: 5px solid #058899;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 25px 0;
+}
+.highlight-box h4 {
+    color: #0baa95;
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+.highlight-box ul {
+    list-style-type: none;
+}
+.highlight-box li {
+    margin-bottom: 8px;
+    padding-left: 20px;
+    position: relative;
+}
+.highlight-box li::before {
+    content: "⚡";
+    position: absolute;
+    left: 0;
+}
+.fonte {
+    border-top: 1px solid #edf2f7;
+    padding-top: 20px;
+    color: #1c6464;
+    font-size: 0.85rem;
+    text-align: right;
+}
+footer {
+    background: #111827;
+    color: #9ca3af;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+footer h3 {
+    color: white;
+    margin-bottom: 10px;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 2rem; }
+    .card-content { padding: 20px; }
+    .card img { height: 250px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🌱 Agro Forte e Sustentável</h1>
+    <p>Descomplicando a ciência, a tecnologia e o futuro do campo!</p>
+</header>
+
+<nav>
+    <button class="active-btn" onclick="abrirAba(event, 'intro')">Introdução</button>
+    <button onclick="abrirAba(event, 'tecnologia')">Smart Field (Tecnologia)</button>
+    <button onclick="abrirAba(event, 'sustentabilidade')">Eco Agro (Sustentabilidade)</button>
+    <button onclick="abrirAba(event, 'economia')">Grana e Impacto (Economia)</button>
+    <button onclick="abrirAba(event, 'futuro')">O Próximo Nível (Futuro)</button>
+</nav>
+
+<main class="main-container">
+
+    <section id="intro" class="tab active">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854" alt="Campo verde">
+            <div class="card-content">
+                <h2>🌾 Muito Além do Campo</h2>
+                <p>
+                    Se você acha que o agronegócio é só plantar e colher, está na hora de atualizar seus conceitos! O <strong>Agro</strong> é uma super engrenagem que conecta a ciência dos laboratórios, a engenharia das máquinas e a logística das grandes cidades.
+                </p>
+                <p>
+                    Ele é a base do que move o país: desde a roupa de algodão que você veste até os alimentos no seu prato e o combustível do transporte público.
+                </p>
+                <div class="highlight-box">
+                    <h4>💡 Fato Rápido:</h4>
+                    <p>O agro não vive isolado. Ele une três grandes setores: o <strong>antes da porteira</strong> (pesquisa e insumos), o <strong>dentro da porteira</strong> (produção e cultivo) e o <strong>depois da porteira</strong> (indústria, mercados e exportação).</p>
+                </div>
+                <div class="fonte">Fonte/Autor: Imagem ChatGPT</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologia" class="tab">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30" alt="Tecnologia no campo">
+            <div class="card-content">
+                <h2>🚜 Smart Field: A Revolução Digital</h2>
+                <p>
+                    Esqueça aquela imagem antiga do campo. Hoje, os produtores rurais usam ferramentas que parecem saídas de um filme de ficção científica para monitorar as fazendas em tempo real.
+                </p>
+                <div class="highlight-box">
+                    <h4>🛠️ Tecnologia em Ação:</h4>
+                    <ul>
+                        <li><strong>Drones e Satélites:</strong> Sobrevoam as plantações tirando fotos multiespectrais para achar pragas antes que elas se espalhem.</li>
+                        <li><strong>Agricultura de Precisão:</strong> Tratores guiados por GPS aplicam a quantidade exata de água ou nutrientes por centímetro de terra, evitando qualquer desperdício.</li>
+                        <li><strong>I.A. e Big Data:</strong> Algoritmos cruzam dados do clima para prever a melhor semana para a colheita.</li>
+                    </ul>
+                </div>
+                <div class="fonte">Fonte/Autor:Imagem ChatGPT</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sustentabilidade" class="tab">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399" alt="Planta brotando no solo">
+            <div class="card-content">
+                <h2>♻️ Eco Agro: Produzir sem Destruir</h2>
+                <p>
+                    O grande desafio da nossa geração é alimentar um planeta em crescimento sem acabar com as nossas florestas. É aí que entra o <strong>Agro Sustentável</strong>, provando que produtividade e preservação andam juntas.
+                </p>
+                <p>
+                    Muitas fazendas no Brasil já operam como verdadeiros ecossistemas tecnológicos de conservação ambiental.
+                </p>
+                <div class="highlight-box">
+                    <h4>🌱 Práticas Sustentáveis Super Importantes:</h4>
+                    <ul>
+                        <li><strong>Plantio Direto:</strong> Cultivar o solo sem arar, mantendo a palha do cultivo anterior para proteger a terra contra erosão.</li>
+                        <li><strong>ILPF (Integração Lavoura-Pecuária-Floresta):</strong> Misturar árvore, gado e plantação no mesmo espaço, recuperando o solo e capturando carbono.</li>
+                        <li><strong>Bioinsumos:</strong> Uso de defensores biológicos (como insetos do bem ou fungos naturais) para controlar pragas sem produtos químicos agressivos.</li>
+                    </ul>
+                </div>
+                <div class="fonte">Fonte/Autor: Imagem ChatGPT</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="economia" class="tab">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8" alt="Plantação de trigo dourada">
+            <div class="card-content">
+                <h2>💰 O Motor da Economia Brasileira</h2>
+                <p>
+                    Na economia, o agronegócio é um verdadeiro gigante. Ele equilibra a balança comercial do país e gera milhões de oportunidades de emprego de norte a sul.
+                </p>
+                <div class="highlight-box">
+                    <h4>📊 Por dentro dos números:</h4>
+                    <ul>
+                        <li>Gera empregos qualificados em áreas como Engenharia, Biologia, TI e Logística.</li>
+                        <li>Garante o abastecimento das cidades brasileiras, controlando a inflação dos alimentos.</li>
+                        <li>Exporta commodities (como soja, milho, carne e café) para mais de 180 países.</li>
+                    </ul>
+                </div>
+                <div class="fonte">Fonte/Autor: Imagem ChatGPT</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="futuro" class="tab">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="Estufa tecnológica">
+            <div class="card-content">
+                <h2>🚀 O Próximo Nível: O Futuro é Agro</h2>
+                <p>
+                    O futuro reserva inovações ainda mais disruptivas. A robótica, o cultivo vertical em cidades e a carne cultivada em laboratório já estão saindo do papel.
+                </p>
+                <p>
+                    A nova geração de profissionais do campo não precisa necessariamente pilotar um trator; eles vão programar softwares agrícolas, analisar dados genéticos e gerenciar cadeias verdes de valor.
+                </p>
+                <div class="highlight-box">
+                    <h4>📢 Mensagem Final:</h4>
+                    <p>O campo mudou. Se conectar com o agro hoje significa entender de sustentabilidade, inovação e segurança alimentar global. O futuro é agro, verde e digital!</p>
+                </div>
+                <div class="fonte">Fonte/Autor: Imagem ChatGPT</div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <h3>🌱 Agro Forte e Sustentável</h3>
+    <p>Projeto Estudantil &copy; 2026. Conectando mentes e cultivando ideias.</p>
+</footer>
+
+<script>
+function abrirAba(evento, idAba){
+    // Esconde todas as abas
+    const abas = document.querySelectorAll('.tab');
+    abas.forEach(tab => tab.classList.remove('active'));
+    
+    // Remove a classe ativa de todos os botões
+    const botoes = document.querySelectorAll('nav button');
+    botoes.forEach(btn => btn.classList.remove('active-btn'));
+    
+    // Mostra a aba atual e adiciona classe ao botão clicado
+    document.getElementById(idAba).classList.add('active');
+    evento.currentTarget.classList.add('active-btn');
+    
+    // Rola a página suavemente para o início do conteúdo se estiver no celular
+    if(window.innerWidth < 600) {
+        document.querySelector('.main-container').scrollIntoView({ behavior: 'smooth' });
+    }
+}
+</script>
+</body>
+</html>
